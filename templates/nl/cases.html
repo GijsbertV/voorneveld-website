@@ -2,11 +2,12 @@
 {% block content %}
 <section class="inner text page-intro">
   <h1>Cases</h1>
-  <p class="lead">Drie veranderingen, en wat ze opleverden.</p>
+  <p class="lead">Verandering waar ik leiding aan gaf en wat ze opleverden.</p>
 </section>
 
-{% for c in cases %}
-<section class="case{{ " band" if loop.index is odd }}" id="{{ c.id }}">
+{# Show the first three cases; the rest fold out. #}
+{% macro case(c, i) %}
+<section class="case{{ " band" if i is odd }}" id="{{ c.id }}">
   <div class="inner">
   <p class="eyebrow">{{ c.client }}</p>
   <h2>{{ c.title }}</h2>
@@ -21,7 +22,7 @@
     </div>
     <div>
       <h3>Het resultaat</h3>
-      <p class="result">{{ c.result }}</p>
+      <p>{{ c.result }}</p>
       {% if c.outcome is defined %}
       <p>{{ c.outcome }}</p>
       {% endif %}
@@ -29,7 +30,30 @@
   </div>
   </div>
 </section>
-{% endfor %}
+{% endmacro %}
+
+{% for c in cases[:3] %}{{ case(c, loop.index) }}{% endfor %}
+{% if cases|length > 3 %}
+<details class="more-cases">
+  <summary class="inner"><span class="button" data-closed="Bekijk nog {{ cases|length - 3 }} cases" data-open="Minder cases tonen">Bekijk nog {{ cases|length - 3 }} cases</span></summary>
+  {% for c in cases[3:] %}{{ case(c, loop.index + 3) }}{% endfor %}
+</details>
+<script>
+  // Open the fold when a link points to a case inside it.
+  function openCase() {
+    var t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    var d = t && t.closest('details');
+    if (d && !d.open) { d.open = true; t.scrollIntoView(); }
+  }
+  openCase(); addEventListener('hashchange', openCase);
+  // One label on the button, swapped when the fold opens or closes.
+  var fold = document.querySelector('.more-cases');
+  fold.addEventListener('toggle', function () {
+    var b = fold.querySelector('summary .button');
+    b.textContent = fold.open ? b.dataset.open : b.dataset.closed;
+  });
+</script>
+{% endif %}
 
 {# Continue the alternation, whatever the number of cases. #}
 <section{% if cases|length is even %} class="band"{% endif %} id="opdrachtgevers">

@@ -1,4 +1,5 @@
 """Build the static site from templates/ and content/ into dist/."""
+import hashlib
 import shutil
 import tomllib
 from pathlib import Path
@@ -43,6 +44,8 @@ def build():
     )
     content = tomllib.loads((ROOT / "content/nl.toml").read_text(encoding="utf-8"))
     content["cases_by_id"] = {c["id"]: c for c in content["cases"]}
+    # Changes with the stylesheet, so browsers fetch a new one instead of a cached copy.
+    content["css_version"] = hashlib.sha256((ROOT / "static/style.css").read_bytes()).hexdigest()[:8]
     shutil.rmtree(DIST, ignore_errors=True)
     shutil.copytree(ROOT / "static", DIST / "static")
 
