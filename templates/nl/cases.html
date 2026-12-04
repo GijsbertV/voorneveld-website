@@ -61,7 +61,7 @@
     <h2>Opdrachtgevers</h2>
     <ul class="logos">
       {% for c in clients %}
-      <li><img src="{{ root }}static/logos/{{ c.logo }}" alt="{{ c.name }}" loading="lazy"></li>
+      <li>{% if c.logo is defined %}<img src="{{ root }}static/logos/{{ c.logo }}" alt="{{ c.name }}" loading="lazy">{% else %}<span class="logo-text">{{ c.name }}</span>{% endif %}</li>
       {% endfor %}
     </ul>
   </div>

@@ -12,8 +12,8 @@ case = "ip_management"
 id = "transformeren"
 title = "Transformeren"
 short = "Functies en activiteiten herontwikkelen en gaan uitvoeren op de manier die de meeste waarde toevoegt."
-when = "Processen duren te lang of leveren te veel fouten op, of het is de vraag waar een onderdeel het best kan zitten."
-experience = "Voor multinationals onderzocht ik de beste samenstelling en locatie van bedrijfsonderdelen, zoals financial shared services en quality assurance. Daarbij woog ik onder meer strategische, technische en fiscale kenmerken."
+when = "Processen duren te lang of leveren te veel fouten op, of het is de vraag wat de beste plaats of positie is voor een bedrijfsonderdeel- of functie."
+experience = "Ik heb voor zowel Nederlandse commericiële- als publieke organisaties en internationale commericiële organisaties onderzocht en bepaald welke activiteiten zij het beste zelf (en waar) kunnen doen en wat ze het beste kunnen uitbesteden."
 case = "ontwikkelen_serviceorganisatie"
 
 [[services]]
@@ -21,7 +21,7 @@ id = "fuseren"
 title = "Fuseren"
 short = "Bouwen van een nieuwe organisatie op de bestaande sterke punten met een duidelijk stappenplan voor de toekomst."
 when = "Een fusie vraagt om operationele integratie, of je organisatie moet anders worden ingericht. Er zijn veel belangen en de tijd is beperkt."
-experience = "Ik begeleidde fusies met twee tot vier partijen: van internationale bedrijven met voornamelijk Amerikaanse eigenaren tot Nederlandse organisaties met oud-ministers in de raad van toezicht."
+experience = "Ik begeleidde fusies tot vier betrokken partijen: van internationale bedrijven met voornamelijk Amerikaanse eigenaren tot Nederlandse organisaties met oud-ministers in de raad van toezicht."
 case = "fuseren_facilitair"
 
 [[cases]]
@@ -78,30 +78,6 @@ outcome = "De verwerkingstijd ging van twee werkdagen naar een halve. Zo kwam er
 name = "NPO"
 logo = "npo.png"
 [[clients]]
-name = "Disney"
-logo = "disney.jpg"
-[[clients]]
-name = "NEP"
-logo = "nep.jpg"
-[[clients]]
-name = "Beeld en Geluid"
-logo = "beeld-en-geluid.jpg"
-[[clients]]
-name = "ESPN"
-logo = "espn.png"
-[[clients]]
-name = "National Geographic"
-logo = "national-geographic.jpg"
-[[clients]]
-name = "BNNVARA"
-logo = "bnn.svg"
-[[clients]]
-name = "Eye"
-logo = "eye.png"
-[[clients]]
-name = "Liberty Global"
-logo = "liberty-global.svg"
-[[clients]]
 name = "Ziggo"
 logo = "ziggo.png"
 [[clients]]
@@ -111,14 +87,41 @@ logo = "kpn.png"
 name = "ING"
 logo = "ing.svg"
 [[clients]]
+name = "TU Delft"
+logo = "tu-delft.png"
+[[clients]]
 name = "Dienst Justitiële Inrichtingen"
 logo = "dji.svg"
 [[clients]]
-name = "TU Delft"
-logo = "tu-delft.png"
+name = "Eye"
+logo = "eye.png"
+[[clients]]
+name = "SCIO Groep"
+logo = "scio.png"
+[[clients]]
+name = "Cargill"
+logo = "cargill.png"
+[[clients]]
+name = "Beeld en Geluid"
+logo = "beeld-en-geluid.jpg"
 [[clients]]
 name = "The European Library"
 logo = "european-library.png"
 [[clients]]
-name = "SCIO Groep"
-logo = "scio.png"
+name = "BNNVARA"
+logo = "bnn.svg"
+[[clients]]
+name = "Disney"
+logo = "disney.svg"
+[[clients]]
+name = "NEP"
+logo = "nep.jpg"
+[[clients]]
+name = "ESPN"
+logo = "espn.png"
+[[clients]]
+name = "National Geographic"
+logo = "national-geographic.svg"
+[[clients]]
+name = "Liberty Global"
+logo = "liberty-global.svg"
